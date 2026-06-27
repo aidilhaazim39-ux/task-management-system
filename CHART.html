@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - UiTM Task System</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .overlay {
+            background: rgba(67,0,115,0.78);
+            min-height: 100vh;
+            padding-bottom: 40px;
+        }
+
+        /* NAV */
+        .navbar {
+            background: #4B0082;
+        }
+
+        .navbar-brand {
+            color: #FFD700 !important;
+            font-weight: bold;
+        }
+
+        /* TITLE */
+        .page-title {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+            font-weight: bold;
+            text-shadow: 2px 2px 10px black;
+        }
+
+        /* CARDS */
+        .card-box {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+            .card-box:hover {
+                transform: translateY(-8px);
+            }
+
+        .number {
+            font-size: 45px;
+            font-weight: bold;
+            color: #4B0082;
+        }
+
+        /* CHART */
+        .chart-box {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            margin-top: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="overlay">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg">
+
+            <div class="container-fluid">
+
+                <a class="navbar-brand">UiTM Task System</a>
+
+                <div>
+
+                    <a class="btn btn-outline-light btn-sm" href="TMDASHBOARD.html">Dashboard</a>
+                    <a class="btn btn-outline-light btn-sm" href="TASKS 3.html">Tasks</a>
+                    <a class="btn btn-outline-light btn-sm" href="USER 4.html">Users</a>
+                    <a class="btn btn-outline-light btn-sm" href="REPORTS 5.html">Reports</a>
+                    <a class="btn btn-warning btn-sm" href="LOGIN 1.html">Logout</a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- TITLE -->
+        <h2 class="page-title">Dashboard Overview</h2>
+
+        <!-- CARDS -->
+        <div class="container mt-4">
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <h4>📋 Tasks</h4>
+                        <div class="number">5</div>
+                        <p>Total Tasks</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <h4>👤 Users</h4>
+                        <div class="number">3</div>
+                        <p>Aidil, Alyaa, Indah</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <h4>📊 Reports</h4>
+                        <div class="number">2</div>
+                        <p>Generated Reports</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CHART -->
+            <div class="chart-box">
+
+                <h4 class="text-center mb-4">Task Status Overview</h4>
+
+                <canvas id="taskChart"></canvas>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CHART SCRIPT -->
+    <script>
+
+const ctx = document.getElementById('taskChart');
+
+new Chart(ctx, {
+
+type: 'bar',
+
+data: {
+    labels: ['Completed', 'In Progress', 'Pending'],
+    datasets: [{
+        label: 'Tasks',
+        data: [2, 2, 1],
+        backgroundColor: [
+            '#198754',
+            '#ffc107',
+            '#dc3545'
+        ],
+        borderRadius: 10
+    }]
+},
+
+options: {
+    responsive: true,
+    plugins: {
+        legend: {
+            display: false
+        }
+    },
+    scales: {
+        y: {
+            beginAtZero: true
+        }
+    }
+}
+
+});
+
+    </script>
+
+</body>
+</html>

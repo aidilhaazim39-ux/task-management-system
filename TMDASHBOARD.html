@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management Dashboard</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .overlay {
+            background: rgba(67,0,115,0.78);
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background: #4B0082;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            color: #FFD700 !important;
+            font-size: 24px;
+        }
+
+        .welcome {
+            text-align: center;
+            color: white;
+            padding-top: 50px;
+        }
+
+            .welcome h1 {
+                font-weight: bold;
+            }
+
+            .welcome p {
+                font-size: 18px;
+            }
+
+        .dashboard-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0px 10px 25px rgba(0,0,0,.3);
+            transition: .3s;
+            height: 100%;
+        }
+
+            .dashboard-card:hover {
+                transform: translateY(-8px);
+            }
+
+            .dashboard-card h2 {
+                color: #4B0082;
+                font-weight: bold;
+            }
+
+        .number {
+            font-size: 45px;
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            color: white;
+            padding-bottom: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="overlay">
+
+        <nav class="navbar navbar-expand-lg">
+
+            <div class="container">
+
+                <a class="navbar-brand" href="#">Task Management System</a>
+
+                <div>
+
+                    <a href="TMDASHBOARD.html" class="btn btn-outline-light btn-sm">Dashboard</a>
+
+                    <a href="TASKS 3.html" class="btn btn-outline-light btn-sm">Tasks</a>
+
+                    <a href="USER 4.html" class="btn btn-outline-light btn-sm">Users</a>
+
+                    <a href="REPORTS 5.html" class="btn btn-outline-light btn-sm">Reports</a>
+
+                    <a href="LOGIN 1.html" class="btn btn-warning btn-sm">Logout</a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <div class="container">
+
+            <div class="welcome">
+
+                <h1>Welcome to UiTM Task Management Dashboard</h1>
+
+                <p>Manage your daily tasks, users and reports efficiently.</p>
+
+            </div>
+
+            <div class="row mt-5 g-4">
+
+                <div class="col-md-4">
+
+                    <div class="dashboard-card">
+
+                        <h2>📋 Tasks</h2>
+
+                        <div class="number">5</div>
+
+                        <p>Total Tasks Available</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="dashboard-card">
+
+                        <h2>👤 Users</h2>
+
+                        <div class="number">3</div>
+
+                        <p>Aidil, Alyaa & Indah</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="dashboard-card">
+
+                        <h2>📊 Reports</h2>
+
+                        <div class="number">2</div>
+
+                        <p>Monthly Reports Generated</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <footer>
+
+                <h5>Universiti Teknologi MARA (UiTM)</h5>
+
+                <p>Task Management System | IMS566 Individual Project</p>
+
+            </footer>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
